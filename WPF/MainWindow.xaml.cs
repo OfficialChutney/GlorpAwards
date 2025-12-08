@@ -40,7 +40,7 @@ namespace WPF
             PromptBox.Visibility = Visibility.Collapsed;
 
 
-            Task.Run(async () =>
+            /*Task.Run(async () =>
             {
                 string awardJsonPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GlorpAwards", "resources", "awards.json");
 
@@ -115,7 +115,9 @@ namespace WPF
                     Dispatcher.Invoke(() => Start(responseAudioPath, chatResponse));
 
                 }
-            });
+            });*/
+
+            Start("C:\\Users\\noah8\\Downloads\\recording_20251207_234841.mp3", "TestText");
 
 
 

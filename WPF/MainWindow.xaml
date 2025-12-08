@@ -1,57 +1,62 @@
 <Window x:Class="WPF.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Glorp" Height="1080" Width="1920"
+        Title="Glorp"
         Background="Blue">
+
     <Grid>
+        <Viewbox Stretch="Fill">
+            <Grid Width="1920" Height="1080">
+                <Grid>
 
-        <!-- Mouth area, overlaid where the mouth should be -->
-        <Grid HorizontalAlignment="Left"
-              VerticalAlignment="Center"
-              Width="1910"
-              Height="1044"
-              Margin="10,0,0,0">
-            <!-- Tweak Margin so this sits over the face mouth -->
+                    <!-- Mouth area, overlaid where the mouth should be -->
+                    <Grid Margin="10,0,0,0">
 
-            <TextBox x:Name="PromptBox"
-                 Margin="10,486,643,36"
-                 FontSize="20"
-                 FontFamily="Arial Black"
-                 TextWrapping="Wrap"
-                 BorderThickness="0"
-                 Background="Transparent"
-        
-                 Text="Some text here!">
-                <TextBox.Template>
-                    <ControlTemplate TargetType="TextBox">
-                        <Border Background="Transparent" BorderThickness="0">
-                            <ScrollViewer x:Name="PART_ContentHost"
-                              VerticalAlignment="Bottom"
-                              HorizontalAlignment="Left" />
-                        </Border>
-                    </ControlTemplate>
-                </TextBox.Template>
-            </TextBox>
+                        <TextBox x:Name="PromptBox"
+                                 Margin="10,486,643,36"
+                                 FontSize="20"
+                                 FontFamily="Arial Black"
+                                 TextWrapping="Wrap"
+                                 BorderThickness="0"
+                                 Background="Transparent"
+                                 Text="Some text here!">
+                            <TextBox.Template>
+                                <ControlTemplate TargetType="TextBox">
+                                    <Border Background="Transparent" BorderThickness="0">
+                                        <ScrollViewer x:Name="PART_ContentHost"
+                                                      VerticalAlignment="Bottom"
+                                                      HorizontalAlignment="Left" />
+                                    </Border>
+                                </ControlTemplate>
+                            </TextBox.Template>
+                        </TextBox>
 
+                        <Image x:Name="MouthZero"
+                               Source="pack://application:,,,/Images/mouth_0.png"
+                               Stretch="Uniform"
+                               Margin="1240,0,10,0"/>
 
-            <Image x:Name="MouthZero"
-                   Source="pack://application:,,,/Images/mouth_0.png"
-                   Stretch="Uniform" Margin="1240,0,10,0"/>
+                        <Image x:Name="MouthOne"
+                               Source="pack://application:,,,/Images/mouth_1.png"
+                               Stretch="Uniform"
+                               Visibility="Collapsed"
+                               Margin="1240,0,10,0"/>
 
-            <Image x:Name="MouthOne"
-                   Source="pack://application:,,,/Images/mouth_1.png"
-                   Stretch="Uniform"
-                   Visibility="Collapsed" Margin="1240,0,10,0"/>
+                        <Image x:Name="MouthTwo"
+                               Source="pack://application:,,,/Images/mouth_2.png"
+                               Stretch="Uniform"
+                               Visibility="Collapsed"
+                               Margin="1240,0,10,0"/>
 
-            <Image x:Name="MouthTwo"
-                   Source="pack://application:,,,/Images/mouth_2.png"
-                   Stretch="Uniform"
-                   Visibility="Collapsed" Margin="1240,0,10,0"/>
+                        <Image x:Name="MouthThree"
+                               Source="pack://application:,,,/Images/mouth_3.png"
+                               Stretch="Uniform"
+                               Visibility="Collapsed"
+                               Margin="1240,0,10,0"/>
 
-            <Image x:Name="MouthThree"
-                   Source="pack://application:,,,/Images/mouth_3.png"
-                   Stretch="Uniform"
-                   Visibility="Collapsed" Margin="1240,0,10,0"/>
-        </Grid>
+                    </Grid>
+                </Grid>
+            </Grid>
+        </Viewbox>
     </Grid>
 </Window>
