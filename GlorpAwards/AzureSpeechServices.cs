@@ -57,7 +57,7 @@ namespace GlorpAwards
 
                     string timestamp = DateTime.Now.ToString("yyyyMMdd_HHmmss");
 
-                    string filePath = Path.Combine(transcriptionPath, $"response_{timestamp}");
+                    string filePath = Path.Combine(transcriptionPath, $"response_{timestamp}.txt");
                     File.WriteAllText(contents: result.Text, path: filePath);
                     return result.Text;
 
