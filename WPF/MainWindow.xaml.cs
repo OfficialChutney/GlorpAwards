@@ -68,8 +68,6 @@ namespace WPF
                 int count = 0;
                 foreach (JsonElement jsonElement in awards.RootElement.EnumerateArray())
                 {
-                    count++;
-                    Console.WriteLine(count);
                     string title = jsonElement.GetProperty("award_name").GetString() ?? string.Empty;
                     string awardDescription = jsonElement.GetProperty("award_description").GetString() ?? string.Empty;
                     string personName = jsonElement.GetProperty("person_name").GetString() ?? string.Empty;
