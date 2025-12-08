@@ -110,6 +110,10 @@ namespace WPF
 
                     string responseAudioPath = await elevenLabs.GenerateSpeechToFileAsync(title, chatResponse);
 
+                    Console.WriteLine("Succeeded! Please press Enter to play the sound");
+
+                    command = Console.ReadLine();
+
                     Dispatcher.Invoke(() => Start(responseAudioPath, chatResponse));
 
                 }
